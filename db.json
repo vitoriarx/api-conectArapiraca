@@ -1,28 +1,84 @@
-package com.example.conectarapiraca.data.repository
-
-import android.util.Log
-import com.example.conectarapiraca.data.api.RemoteEstabelecimentoApiDataSource
-import com.example.conectarapiraca.data.db.EstabelecimentoDao
-import com.example.conectarapiraca.domain.Estabelecimento
-
-// Repository com dois Data Sources: local (Room) e remoto (Fake API)
-class EstabelecimentoRepository(
-    private val localEstabelecimentoDataSource: EstabelecimentoDao,
-    private val remoteEstabelecimentoDataSource: RemoteEstabelecimentoApiDataSource,
-) {
-
-    suspend fun findByCategoria(categoria: String): List<Estabelecimento> {
-        try {
-            // 1. Busca os dados atualizados na API
-            val estabelecimentos = remoteEstabelecimentoDataSource.findAll()
-            // 2. Salva/atualiza no banco local
-            localEstabelecimentoDataSource.upsertAll(estabelecimentos)
-        } catch (e: Exception) {
-            // Sem internet ou erro na API: segue com o que já está salvo no Room
-            Log.e("EstabelecimentoRepo", "Falha ao buscar na Fake API", e)
-        }
-
-        // 3. O banco local é a fonte única de verdade (funciona offline)
-        return localEstabelecimentoDataSource.findByCategoria(categoria)
+{
+  "estabelecimentos": [
+    {
+      "id": 1,
+      "nome": "Restaurante Sabor Nordestino",
+      "categoria": "Restaurantes",
+      "endereco": "Centro, Arapiraca - AL",
+      "cep": "57300000",
+      "telefone": "(82) 99999-0001",
+      "avaliacao": 4.5,
+      "imageUrl": ""
+    },
+    {
+      "id": 2,
+      "nome": "Restaurante Mesa Farta",
+      "categoria": "Restaurantes",
+      "endereco": "Centro, Arapiraca - AL",
+      "cep": "57300000",
+      "telefone": "(82) 99999-0002",
+      "avaliacao": 4.2,
+      "imageUrl": ""
+    },
+    {
+      "id": 3,
+      "nome": "Academia Movimento",
+      "categoria": "Academias",
+      "endereco": "Centro, Arapiraca - AL",
+      "cep": "57300000",
+      "telefone": "(82) 99999-0003",
+      "avaliacao": 4.7,
+      "imageUrl": ""
+    },
+    {
+      "id": 4,
+      "nome": "Academia Força Total",
+      "categoria": "Academias",
+      "endereco": "Centro, Arapiraca - AL",
+      "cep": "57300000",
+      "telefone": "(82) 99999-0004",
+      "avaliacao": 4.3,
+      "imageUrl": ""
+    },
+    {
+      "id": 5,
+      "nome": "Loja Central",
+      "categoria": "Lojas",
+      "endereco": "Centro, Arapiraca - AL",
+      "cep": "57300000",
+      "telefone": "(82) 99999-0005",
+      "avaliacao": 4.1,
+      "imageUrl": ""
+    },
+    {
+      "id": 6,
+      "nome": "Loja Moda Já",
+      "categoria": "Lojas",
+      "endereco": "Centro, Arapiraca - AL",
+      "cep": "57300000",
+      "telefone": "(82) 99999-0006",
+      "avaliacao": 4.0,
+      "imageUrl": ""
+    },
+    {
+      "id": 7,
+      "nome": "Bar do Centro",
+      "categoria": "Bares",
+      "endereco": "Centro, Arapiraca - AL",
+      "cep": "57300000",
+      "telefone": "(82) 99999-0007",
+      "avaliacao": 4.4,
+      "imageUrl": ""
+    },
+    {
+      "id": 8,
+      "nome": "Bar da Praça",
+      "categoria": "Bares",
+      "endereco": "Centro, Arapiraca - AL",
+      "cep": "57300000",
+      "telefone": "(82) 99999-0008",
+      "avaliacao": 4.6,
+      "imageUrl": ""
     }
+  ]
 }
