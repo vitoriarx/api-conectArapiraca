@@ -79,6 +79,246 @@
       "telefone": "(82) 99999-0008",
       "avaliacao": 4.6,
       "imageUrl": ""
+    },
+    {
+      "id": 9,
+      "nome": "Cantinho do Sertão",
+      "categoria": "Restaurantes",
+      "endereco": "Senador Arnon de Melo, Arapiraca - AL",
+      "cep": "57300000",
+      "telefone": "(82) 99999-0009",
+      "avaliacao": 4.6,
+      "imageUrl": ""
+    },
+    {
+      "id": 10,
+      "nome": "Bistrô Agreste",
+      "categoria": "Restaurantes",
+      "endereco": "Eldorado, Arapiraca - AL",
+      "cep": "57300000",
+      "telefone": "(82) 99999-0010",
+      "avaliacao": 4.4,
+      "imageUrl": ""
+    },
+    {
+      "id": 11,
+      "nome": "Churrascaria Fogo de Chão Arapiraca",
+      "categoria": "Restaurantes",
+      "endereco": "Massaranduba, Arapiraca - AL",
+      "cep": "57300000",
+      "telefone": "(82) 99999-0011",
+      "avaliacao": 4.3,
+      "imageUrl": ""
+    },
+    {
+      "id": 12,
+      "nome": "Restaurante Tempero da Vó",
+      "categoria": "Restaurantes",
+      "endereco": "Primavera, Arapiraca - AL",
+      "cep": "57300000",
+      "telefone": "(82) 99999-0012",
+      "avaliacao": 4.7,
+      "imageUrl": ""
+    },
+    {
+      "id": 13,
+      "nome": "Pizzaria Forno a Lenha",
+      "categoria": "Restaurantes",
+      "endereco": "Alto do Cruzeiro, Arapiraca - AL",
+      "cep": "57300000",
+      "telefone": "(82) 99999-0013",
+      "avaliacao": 4.1,
+      "imageUrl": ""
+    },
+    {
+      "id": 14,
+      "nome": "Sushi Arapiraca",
+      "categoria": "Restaurantes",
+      "endereco": "Cavaco, Arapiraca - AL",
+      "cep": "57300000",
+      "telefone": "(82) 99999-0014",
+      "avaliacao": 4.0,
+      "imageUrl": ""
+    },
+    {
+      "id": 15,
+      "nome": "Academia Corpo em Forma",
+      "categoria": "Academias",
+      "endereco": "Planalto, Arapiraca - AL",
+      "cep": "57300000",
+      "telefone": "(82) 99999-0015",
+      "avaliacao": 4.5,
+      "imageUrl": ""
+    },
+    {
+      "id": 16,
+      "nome": "Studio Fit Agreste",
+      "categoria": "Academias",
+      "endereco": "Centro, Arapiraca - AL",
+      "cep": "57300000",
+      "telefone": "(82) 99999-0016",
+      "avaliacao": 4.6,
+      "imageUrl": ""
+    },
+    {
+      "id": 17,
+      "nome": "Academia Power Gym",
+      "categoria": "Academias",
+      "endereco": "Capiatã, Arapiraca - AL",
+      "cep": "57300000",
+      "telefone": "(82) 99999-0017",
+      "avaliacao": 4.2,
+      "imageUrl": ""
+    },
+    {
+      "id": 18,
+      "nome": "CrossFit Arapiraca",
+      "categoria": "Academias",
+      "endereco": "Novo Horizonte, Arapiraca - AL",
+      "cep": "57300000",
+      "telefone": "(82) 99999-0018",
+      "avaliacao": 4.8,
+      "imageUrl": ""
+    },
+    {
+      "id": 19,
+      "nome": "Academia Vida Ativa",
+      "categoria": "Academias",
+      "endereco": "Ouro Preto, Arapiraca - AL",
+      "cep": "57300000",
+      "telefone": "(82) 99999-0019",
+      "avaliacao": 4.0,
+      "imageUrl": ""
+    },
+    {
+      "id": 20,
+      "nome": "Studio Pilates Equilíbrio",
+      "categoria": "Academias",
+      "endereco": "Jardim Esperança, Arapiraca - AL",
+      "cep": "57300000",
+      "telefone": "(82) 99999-0020",
+      "avaliacao": 4.4,
+      "imageUrl": ""
+    },
+    {
+      "id": 21,
+      "nome": "Calçados Passo Certo",
+      "categoria": "Lojas",
+      "endereco": "Brasília, Arapiraca - AL",
+      "cep": "57300000",
+      "telefone": "(82) 99999-0021",
+      "avaliacao": 4.3,
+      "imageUrl": ""
+    },
+    {
+      "id": 22,
+      "nome": "Magazine Arapiraca",
+      "categoria": "Lojas",
+      "endereco": "Santa Edwiges, Arapiraca - AL",
+      "cep": "57300000",
+      "telefone": "(82) 99999-0022",
+      "avaliacao": 4.2,
+      "imageUrl": ""
+    },
+    {
+      "id": 23,
+      "nome": "Loja Casa & Cia",
+      "categoria": "Lojas",
+      "endereco": "Baixa Grande, Arapiraca - AL",
+      "cep": "57300000",
+      "telefone": "(82) 99999-0023",
+      "avaliacao": 4.4,
+      "imageUrl": ""
+    },
+    {
+      "id": 24,
+      "nome": "Boutique Elegância",
+      "categoria": "Lojas",
+      "endereco": "Cacimbas, Arapiraca - AL",
+      "cep": "57300000",
+      "telefone": "(82) 99999-0024",
+      "avaliacao": 4.6,
+      "imageUrl": ""
+    },
+    {
+      "id": 25,
+      "nome": "Ótica Visão Clara",
+      "categoria": "Lojas",
+      "endereco": "Senador Arnon de Melo, Arapiraca - AL",
+      "cep": "57300000",
+      "telefone": "(82) 99999-0025",
+      "avaliacao": 4.5,
+      "imageUrl": ""
+    },
+    {
+      "id": 26,
+      "nome": "Livraria Saber",
+      "categoria": "Lojas",
+      "endereco": "Eldorado, Arapiraca - AL",
+      "cep": "57300000",
+      "telefone": "(82) 99999-0026",
+      "avaliacao": 4.7,
+      "imageUrl": ""
+    },
+    {
+      "id": 27,
+      "nome": "Boteco do Zé",
+      "categoria": "Bares",
+      "endereco": "Massaranduba, Arapiraca - AL",
+      "cep": "57300000",
+      "telefone": "(82) 99999-0027",
+      "avaliacao": 4.3,
+      "imageUrl": ""
+    },
+    {
+      "id": 28,
+      "nome": "Bar Cantinho da Seresta",
+      "categoria": "Bares",
+      "endereco": "Primavera, Arapiraca - AL",
+      "cep": "57300000",
+      "telefone": "(82) 99999-0028",
+      "avaliacao": 4.5,
+      "imageUrl": ""
+    },
+    {
+      "id": 29,
+      "nome": "Choperia Agreste",
+      "categoria": "Bares",
+      "endereco": "Alto do Cruzeiro, Arapiraca - AL",
+      "cep": "57300000",
+      "telefone": "(82) 99999-0029",
+      "avaliacao": 4.2,
+      "imageUrl": ""
+    },
+    {
+      "id": 30,
+      "nome": "Bar Ponto de Encontro",
+      "categoria": "Bares",
+      "endereco": "Cavaco, Arapiraca - AL",
+      "cep": "57300000",
+      "telefone": "(82) 99999-0030",
+      "avaliacao": 4.0,
+      "imageUrl": ""
+    },
+    {
+      "id": 31,
+      "nome": "Espetinho do Lago",
+      "categoria": "Bares",
+      "endereco": "Planalto, Arapiraca - AL",
+      "cep": "57300000",
+      "telefone": "(82) 99999-0031",
+      "avaliacao": 4.7,
+      "imageUrl": ""
+    },
+    {
+      "id": 32,
+      "nome": "Bar Sertão Raiz",
+      "categoria": "Bares",
+      "endereco": "Centro, Arapiraca - AL",
+      "cep": "57300000",
+      "telefone": "(82) 99999-0032",
+      "avaliacao": 4.1,
+      "imageUrl": ""
     }
   ]
 }
